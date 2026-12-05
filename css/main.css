@@ -5377,6 +5377,45 @@ Created using IcoMoon - icomoon.io
   color: #fff;
   text-transform: uppercase; }
 
+/* Optional company logos in experience cards. */
+.cc-experience .cc-experience-header .cc-company-logo {
+  display: block;
+  box-sizing: border-box;
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 1.25rem);
+  max-height: 2.75rem;
+  margin: 0.75rem auto 0;
+  padding: 0.25rem 0.5rem;
+  object-fit: contain;
+  background-color: #fff;
+  border-radius: 0.25rem; }
+
+.cc-experience .cc-experience-header .cc-company-logo--large {
+  max-height: 3.5rem;
+  max-width: min(14rem, calc(100% - 1.25rem));
+}
+
+.cc-experience .cc-experience-header .cc-company-logo--vertical {
+  max-height: 4.5rem; }
+
+.cc-experience .cc-experience-header .cc-company-logo--transparent {
+  background-color: transparent; }
+
+@media (max-width: 767.98px) {
+  .cc-experience .cc-experience-header .cc-company-logo {
+    max-width: min(12rem, calc(100% - 1.25rem));
+    max-height: 2.5rem; }
+
+  .cc-experience .cc-experience-header .cc-company-logo--vertical {
+    max-width: min(7rem, calc(100% - 1.25rem));
+    max-height: 3.75rem; }
+}
+
+.cc-experience .cc-experience-header .cc-company-logo--vertical.cc-company-logo--large {
+  max-width: min(9rem, calc(100% - 1.25rem));
+  max-height: clamp(6.5rem, 15vw, 7.5rem); }
+
 /* Education Style */
 .cc-education .h5 {
   margin-bottom: 0; }
