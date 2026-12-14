@@ -5377,6 +5377,21 @@ Created using IcoMoon - icomoon.io
   color: #fff;
   text-transform: uppercase; }
 
+.cc-experience .cc-acquisition {
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid #0aaadf;
+  border-radius: 0.1875rem;
+  background: #eef8fc;
+  color: #31454f; }
+
+.cc-experience .cc-acquisition p {
+  margin: 0; }
+
+.cc-experience .cc-acquisition .cc-acquisition-title {
+  margin-bottom: 0.125rem;
+  font-weight: 700; }
+
 /* Optional company logos in experience cards. */
 .cc-experience .cc-experience-header .cc-company-logo {
   display: block;
